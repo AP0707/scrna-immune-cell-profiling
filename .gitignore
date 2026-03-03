@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Large data files (too big for GitHub)
+data/raw/
+data/*.h5ad
+
+# Jupyter
+.ipynb_checkpoints/
