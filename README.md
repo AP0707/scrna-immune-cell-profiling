@@ -145,22 +145,3 @@ Python 3.10 · Scanpy 1.11 · AnnData · UMAP · Leiden (leidenalg) ·
 scikit-learn · seaborn · matplotlib · pandas · numpy
 
 ---
-
-## What I learned
-
-Going into this I understood the concept of gene expression but had never 
-worked with single-cell data. A few things surprised me:
-
-- How well unsupervised clustering recovers known biology. The algorithm had 
-  no idea what a monocyte was — it just found that certain cells consistently 
-  co-express LYZ, S100A9, and CST3, and grouped them together. That group 
-  turned out to be exactly what immunologists call a monocyte.
-
-- How strong the transcriptional signal is. An AUC of 0.999 sounds too good, 
-  but it reflects the fact that different immune cell types really do have 
-  dramatically different gene expression programs. The biology is doing most 
-  of the work.
-
-- The importance of the preprocessing decisions. Changing the mitochondrial 
-  threshold or the HVG count noticeably affects downstream clustering. There 
-  is more judgment involved than I expected.
